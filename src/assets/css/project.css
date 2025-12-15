@@ -1,0 +1,130 @@
+body {
+  background-color: rgb(235, 235, 235);
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  margin-top: 10px;
+}
+
+.nav-top {
+  background-color: white;
+  padding-left: 50px;
+}
+
+.navbar-home {
+  border: none;
+  background-color: white;
+}
+
+.navbar-project {
+  border: none;
+  background-color: white;
+}
+
+.nav-left {
+  display: flex;
+  gap: 40px;
+}
+
+.dumbways {
+  height: 50px;
+  width: 50px;
+}
+
+.contact-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 60px;
+  background-color: black;
+  border: none;
+  height: 30px;
+  width: 120px;
+}
+
+.my {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.container {
+  width: auto;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  margin-left: 400px;
+  background-color: rgb(235, 235, 235);
+}
+
+.submit-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100px;
+  height: 30px;
+  border: none;
+  margin-left: 320px;
+  margin-top: 20px;
+}
+
+.project-list {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.data-card {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  grid-gap: 20px;
+  width: 100%;
+  max-width: 1000px;
+  padding: 20px;
+}
+
+.card-shadow {
+  background: #ffffff;
+  border-radius: 12px;
+  width: 300px;
+}
+
+.card-shadow:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.image-card {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.text-muted {
+  color: #777;
+  font-size: 14px;
+}
+
+.card-text {
+  font-size: 14px;
+  margin: 8px 0;
+  line-height: 1.4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

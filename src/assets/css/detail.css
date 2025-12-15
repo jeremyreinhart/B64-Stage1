@@ -1,0 +1,86 @@
+body {
+  background-color: rgb(235, 235, 235);
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  margin-top: 10px;
+}
+
+.nav-top {
+  background-color: white;
+  padding-left: 50px;
+}
+
+.navbar-home {
+  border: none;
+  background-color: white;
+}
+
+.navbar-project {
+  border: none;
+  background-color: white;
+}
+
+.nav-left {
+  display: flex;
+  gap: 40px;
+}
+
+.dumbways {
+  height: 50px;
+  width: 50px;
+}
+
+.contact-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 60px;
+  background-color: black;
+  border: none;
+  height: 30px;
+  width: 120px;
+}
+
+.name-project {
+  text-align: center;
+  font-size: 30px;
+  margin-top: 20px;
+}
+
+.container {
+  margin: 10px 20px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  width: auto;
+}
+
+.image-detail {
+  width: 500px;
+  height: 400px;
+  margin: 20px 20px;
+}
+
+.page-detail {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.date-tech {
+  display: flex;
+  flex-direction: column;
+}
+
+.desc {
+  text-align: justify;
+  margin-left: 180px;
+}
+
+.back {
+  width: 100px;
+  margin-left: 180px;
+}
