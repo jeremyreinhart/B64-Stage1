@@ -1,0 +1,101 @@
+body {
+  background-color: rgb(235, 235, 235);
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  margin-top: 10px;
+}
+
+.nav-top {
+  background-color: white;
+  padding-left: 50px;
+}
+
+.navbar-home {
+  border: none;
+  background-color: white;
+}
+
+.navbar-project {
+  border: none;
+  background-color: white;
+}
+
+.nav-left {
+  display: flex;
+  gap: 40px;
+}
+
+.dumbways {
+  height: 50px;
+  width: 50px;
+}
+
+.contact-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 60px;
+  border: none;
+}
+
+.container {
+  display: flex;
+  gap: 100px;
+  justify-content: center;
+  align-items: center;
+  height: 500px;
+  background-color: white;
+  margin: 100px auto;
+}
+
+.lorem {
+  text-align: justify;
+  font-size: medium;
+}
+
+.item-1 {
+  background-color: white;
+  width: 50%;
+}
+
+.contact-card {
+  width: 150px;
+  height: 40px;
+  border: none;
+}
+
+.cv {
+  margin-top: 10px;
+  color: black;
+}
+
+.cv-contact {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.social-media {
+  margin-top: 20px;
+  display: flex;
+  gap: 30px;
+}
+
+.soc-item {
+  color: black;
+}
+
+.picture-profile {
+  height: 320px;
+  width: 300px;
+}
+
+.identity {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}

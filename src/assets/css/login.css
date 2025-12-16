@@ -1,0 +1,71 @@
+body {
+  background-color: rgb(235, 235, 235);
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  margin-top: 10px;
+}
+
+.nav-top {
+  background-color: white;
+  padding-left: 50px;
+}
+
+.navbar-home {
+  border: none;
+  background-color: white;
+}
+
+.navbar-project {
+  border: none;
+  background-color: white;
+}
+
+.nav-left {
+  display: flex;
+  gap: 40px;
+}
+
+.dumbways {
+  height: 50px;
+  width: 50px;
+}
+
+.contact-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 60px;
+  border: none;
+}
+
+.my {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.wrapper {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 600px;
+  background-color: rgb(232, 149, 149);
+  padding: 30px;
+}
+
+.submit-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100px;
+  height: 30px;
+  border: none;
+  margin-left: 400px;
+  margin-top: 20px;
+}
